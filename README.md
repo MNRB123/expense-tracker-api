@@ -1,12 +1,21 @@
 # Expense Tracker API
 
-FastAPI aur SQLite se banaya gaya kharcha track karne ka backend.
+A backend API built with FastAPI and SQLite to track daily expenses.
 
 ## Features
-- POST /expenses - Naya kharcha add karo
-- GET /expenses - Saare kharche dekho
-- GET /total - Total kharcha dekho
+- POST /expenses - Add a new expense
+- GET /expenses - View all expenses
+- GET /total - Get total spending
 
-## Kaise Chalaye
+## Tech Stack
+- Python
+- FastAPI
+- SQLite
+
+## How to Run
+
 pip install -r requirements.txt
+
 python -m uvicorn main:app --reload
+
+Then open http://127.0.0.1:8000/docs
