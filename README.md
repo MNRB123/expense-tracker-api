@@ -6,6 +6,7 @@ A backend API built with FastAPI and SQLite to track daily expenses.
 - POST /expenses - Add a new expense
 - GET /expenses - View all expenses
 - GET /total - Get total spending
+- DELETE /expenses/{id} - Delete an expense
 
 ## Tech Stack
 - Python

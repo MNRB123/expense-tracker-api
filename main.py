@@ -49,3 +49,15 @@ def get_total():
     conn.close()
     total = row["total"] if row["total"] else 0
     return {"total_kharcha": total}
+
+@app.delete("/expenses/{expense_id}")
+def delete_expense(expense_id: int):
+    conn = get_db()
+    cur = conn.cursor()
+    cur.execute("DELETE FROM expenses WHERE id = ?", (expense_id,))
+    conn.commit()
+    deleted = cur.rowcount
+    conn.close()
+    if deleted == 0:
+        return {"message": "Ye id wala kharcha nahi mila"}
+    return {"message": "Kharcha delete ho gaya", "id": expense_id}
